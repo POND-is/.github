@@ -54,7 +54,7 @@ The POND Foundation "will be created to help build, nurture and cultivate this k
 - 🌐 Website: [pond.is](https://www.pond.is) · ✉️ [foundation@pond.is](mailto:foundation@pond.is)
 - 💬 Discord: [discord.gg/kNvtcjPmJ7](https://discord.gg/kNvtcjPmJ7)
 - 🎙️ [PONDcast](https://www.pond.is/p/pondcast-weekly-meeting-for-the-pond): weekly meeting, Thursdays at 6:30 PM PT on Discord
-- 👽 Reddit: [r/PONDAI](https://www.reddit.com/r/PONDAI/)
+- ▶️ YouTube: [POND Foundation](https://www.youtube.com/playlist?list=PLar7rpaoPy6g)
 - 𝕏 Community: [POND Intelligence (AI)](https://x.com/i/communities/1695429836993712389)
 - 🤗 Hugging Face: [POND-is](https://huggingface.co/POND-is)
 - 📝 Medium: [POND Foundation](https://medium.com/pond-foundation)
